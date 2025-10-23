@@ -20,7 +20,9 @@ sudo apt install -y \
     gcc \
     gdb-multiarch \
     qemu \
-    qemu-system-x86
+    qemu-system-x86 \
+    seabios \
+    vgabios
 
 # Check NASM version
 nasm_version=$(nasm -v | grep -oP '(?<=version )[\d.]+')
